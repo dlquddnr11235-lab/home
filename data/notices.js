@@ -1,1 +1,1 @@
-window.CHEONGYAK_NOTICE_DATA={"updatedAt":"2026-12-21T21:48:59.9554106Z","items":[]};
+window.CHEONGYAK_NOTICE_DATA={"items":[],"updatedAt":"2026-12-22T03:13:45.6636466Z"};
